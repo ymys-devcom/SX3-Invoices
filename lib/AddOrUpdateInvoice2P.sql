@@ -1,0 +1,1 @@
+CALL frAddOrUpdateInvoice2P({{ in_OrderID }}, {{ in_SellerID }}, {{ in_SellerInvoiceID }}, {{ in_SageX3InvoiceID }}, {{ in_SageX3InvoiceAmount }})

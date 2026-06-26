@@ -1,0 +1,54 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "20e1cd3c-55c0-11f0-880c-eb34ab828400",
+  "appTemplate": {
+    "urlFragmentDefinitions": [
+      {
+        "ordered": [
+          {
+            "name": "startdate"
+          },
+          {
+            "value": "{{ dateRange.value.start }}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "enddate"
+          },
+          {
+            "value": "{{ dateRange.value.end }}"
+          }
+        ]
+      }
+    ],
+    "appMaxWidth": "1600px",
+    "pageLoadValueOverrides": [
+      {
+        "ordered": [
+          {
+            "name": "sharedFrom.value"
+          },
+          {
+            "value": "{{ urlparams.hash.startdate }}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "sharedTo.value"
+          },
+          {
+            "value": "{{ urlparams.hash.enddate }}"
+          }
+        ]
+      }
+    ],
+    "isFetching": true,
+    "version": "3.334.0"
+  }
+}
